@@ -97,7 +97,7 @@ public class Main {
         edad = teclado6.nextInt();
 
         if (edad >= 10){
-            System.out.println("Puede iniciar su aventura Pokémon :D");
+            System.out.println("Puede iniciar su aventura Pokémon :)");
         }
         else {
             System.out.println("Aún es muy joven para ser entrenador :(");
